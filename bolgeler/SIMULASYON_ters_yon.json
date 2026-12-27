@@ -1,0 +1,70 @@
+{
+  "_aciklama": "SİMÜLASYON — GERÇEK İHLAL DEĞİLDİR. Örnek veride ters yönde giden araç olmadığı için üst yolun izin verilen yönü BİLEREK ters tanımlandı. Amaç ters yön tespitinin çalıştığını göstermektir: üst yoldaki araçlar ihlalli, alt yoldakiler ihlalsiz görünmelidir.",
+  "referans_kare": "1214.jpg",
+  "bolgeler": [
+    {
+      "ad": "alt_yol",
+      "tur": "ters_yon",
+      "cokgen": [
+        [
+          -3270.8,
+          -1246.8
+        ],
+        [
+          2835.4,
+          981.4
+        ],
+        [
+          2756.5,
+          1197.5
+        ],
+        [
+          -3349.6,
+          -1030.7
+        ]
+      ],
+      "yon_ok": [
+        [
+          731.0,
+          330.6
+        ],
+        [
+          1106.7,
+          467.7
+        ]
+      ]
+    },
+    {
+      "ad": "ust_yol",
+      "tur": "ters_yon",
+      "cokgen": [
+        [
+          -3190.2,
+          -1467.5
+        ],
+        [
+          2915.9,
+          760.7
+        ],
+        [
+          2843.9,
+          958.0
+        ],
+        [
+          -3262.2,
+          -1270.3
+        ]
+      ],
+      "yon_ok": [
+        [
+          816.7,
+          95.8
+        ],
+        [
+          1192.4,
+          232.9
+        ]
+      ]
+    }
+  ]
+}

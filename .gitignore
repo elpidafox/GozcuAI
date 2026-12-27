@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.log
+
+# Model ağırlıkları: yalnızca sistemin kullandığı son modeller depoda
+*.pt
+*.engine
+modeller/*
+!modeller/arac.pt
+!modeller/arac_mobese.pt
+!modeller/kavga.pt
+!modeller/kavga_gorunum.pt
+!modeller/kaza.pt
+!modeller/plaka.pt
+!modeller/refuj.pt
+!modeller/yaya_gecidi.pt
+!modeller/yaya_gecidi_drone.pt
+!modeller/yol.pt
+!yolo26s.pt
+weights/
+runs/
+
+# Veri setleri, ölçüm kayıtları ve eğitim çıktıları (büyük; lisansları yeniden dağıtıma izin vermeyebilir)
+veri/
+egitim_kosulari/
+
+# Çalıştırma çıktıları
+cikti*/
+ornek_videolar/
+*.mp4
+
+# Ham videolar (kaynakları videolar/kaynaklar.txt dosyasında)
+videolar/*/
+videolar/*.mp4
+*.webm
+*.mkv
+*.ogv

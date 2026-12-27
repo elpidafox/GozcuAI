@@ -1,0 +1,12 @@
+{
+  "_aciklama": "Gösterim: dar sokak boyunca park yasağı. Örnek videoda drone hızlı ilerlediği için araçlar 2-4 sn görünür; bu yüzden izin verilen süre 2 sn seçildi (gerçek uygulamada 5 dk vb. olur).",
+  "referans_kare": "0292.jpg",
+  "bolgeler": [
+    {
+      "ad": "sokak",
+      "tur": "yasak_park",
+      "cokgen": [[860, 0], [1320, 0], [1400, 480], [1660, 1080], [1200, 1080], [1080, 700], [900, 240]],
+      "sure_s": 2.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# GPU için CUDA'lı PyTorch ayrıca kurulmalı (https://pytorch.org/get-started/locally/)
+ultralytics>=8.3
+opencv-python>=4.9
+numpy>=1.26
+lap>=0.5.12      # BoT-SORT / ByteTrack eşleştirmesi
+fast-plate-ocr[onnx-gpu]>=1.1   # MOBESE plaka okuma (MIT); yoksa easyocr kullanılır
+pytest>=8.0
